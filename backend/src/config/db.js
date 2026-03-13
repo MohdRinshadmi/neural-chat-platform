@@ -30,7 +30,7 @@ mongoose.connection.on('disconnected', () => {
     logger.warn('⚠️  MongoDB disconnected');
 });
 
-mongoose.connection.on('error', (/** @type {Error} */ err) => {
+mongoose.connection.on('error', (err) => {
     logger.error(`MongoDB error: ${err.message}`);
 });
 
